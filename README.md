@@ -28,6 +28,7 @@ First launch triggers the macOS camera permission prompt. Grant it once.
 ## Controls
 
 - **Drag** anywhere on the video to move the window
+- **Click** the video → toggle a big red X, to mark a stretch of the screencast to cut later
 - **Right-click** the video → Quit
 - **Menu bar** 📷 icon → Quit
 
